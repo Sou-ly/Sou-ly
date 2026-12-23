@@ -4,7 +4,7 @@ Amazon · ex-AMD · EPFL
 
 I work on ML performance and hardware–software co-design. My research focuses on how few bits we can use to store a language model. I write GPU kernels to make those smaller models run faster.
 
-[Website](https://sou-ly.github.io/) · [Papers](https://sou-ly.github.io/#papers) · [Project portfolio](https://sou-ly.github.io/portfolio/) · [Résumé](https://sou-ly.github.io/assets/souleyman-boudouh.pdf?v=6) · [LinkedIn](https://linkedin.com/in/souleyman-boudouh-8903b8235)
+[Website](https://sou-ly.github.io/) · [Papers](https://sou-ly.github.io/#papers) · [Project portfolio](https://sou-ly.github.io/portfolio/) · [Résumé](https://sou-ly.github.io/assets/souleyman-boudouh.pdf?v=7) · [LinkedIn](https://linkedin.com/in/souleyman-boudouh-8903b8235)
 
 ### Selected work
 
